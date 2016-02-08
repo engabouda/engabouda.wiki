@@ -1,0 +1,3 @@
+![zamalek](https://yt3.ggpht.com/-KJPReuTtyOE/AAAAAAAAAAI/AAAAAAAAAAA/1_ccb3Ck_Ag/s900-c-k-no/photo.jpg)
+
+`<iframe allowTransparency='true' expr:src='&quot;http://www.facebook.com/plugins/like.php?href=&quot; + data:post.url + &quot;&amp;layout=button_count&amp;show_faces=false&amp;width=100&amp; action=like&amp;font=arial&amp;colorscheme=light&quot;' frameborder='0' scrolling='no' style='border:none; overflow:hidden; width:100px; height:20px;'/>`
