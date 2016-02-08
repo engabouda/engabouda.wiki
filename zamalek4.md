@@ -1,2 +1,11 @@
 ![zamalek](https://yt3.ggpht.com/-KJPReuTtyOE/AAAAAAAAAAI/AAAAAAAAAAA/1_ccb3Ck_Ag/s900-c-k-no/photo.jpg)
-[aa](<iframe allowTransparency='true' expr:src='&quot;http://www.facebook.com/plugins/like.php?href=&quot; + data:post.url + &quot;&amp;layout=button_count&amp;show_faces=false&amp;width=100&amp; action=like&amp;font=arial&amp;colorscheme=light&quot;' frameborder='0' scrolling='no' style='border:none; overflow:hidden; width:100px; height:20px;'/>)
+
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/ar_AR/sdk.js#xfbml=1&version=v2.5";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+<div class="fb-like" data-href="https://github.com/engabouda/engabouda/wiki/zamalek4" data-layout="standard" data-action="like" data-show-faces="true" data-share="true"></div>
